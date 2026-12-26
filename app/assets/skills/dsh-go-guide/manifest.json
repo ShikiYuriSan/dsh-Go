@@ -40,7 +40,26 @@
     "en-16-terminal.md": "en/16-terminal.md",
     "en-17-workspaces.md": "en/17-workspaces.md",
     "en-18-schedules.md": "en/18-schedules.md",
-    "en-19-companion.md": "en/19-companion.md"
+    "en-19-companion.md": "en/19-companion.md",
+    "th-01-chat.md": "th/01-chat.md",
+    "th-02-models.md": "th/02-models.md",
+    "th-03-engine-hosts.md": "th/03-engine-hosts.md",
+    "th-04-phone-control.md": "th/04-phone-control.md",
+    "th-05-web.md": "th/05-web.md",
+    "th-06-pets.md": "th/06-pets.md",
+    "th-07-sharing.md": "th/07-sharing.md",
+    "th-08-plugins.md": "th/08-plugins.md",
+    "th-09-appearance.md": "th/09-appearance.md",
+    "th-10-settings.md": "th/10-settings.md",
+    "th-11-faq.md": "th/11-faq.md",
+    "th-12-bots.md": "th/12-bots.md",
+    "th-13-tavern.md": "th/13-tavern.md",
+    "th-14-all-features.md": "th/14-all-features.md",
+    "th-15-agents.md": "th/15-agents.md",
+    "th-16-terminal.md": "th/16-terminal.md",
+    "th-17-workspaces.md": "th/17-workspaces.md",
+    "th-18-schedules.md": "th/18-schedules.md",
+    "th-19-companion.md": "th/19-companion.md"
   },
   "harmony": {
     "harmony-SKILL.md": "SKILL.md",
@@ -68,6 +87,18 @@
     "harmony-en-11-faq.md": "en/11-faq.md",
     "harmony-en-16-terminal.md": "en/16-terminal.md",
     "harmony-en-18-schedules.md": "en/18-schedules.md",
-    "harmony-en-19-companion.md": "en/19-companion.md"
+    "harmony-en-19-companion.md": "en/19-companion.md",
+    "harmony-th-01-chat.md": "th/01-chat.md",
+    "harmony-th-03-engine-hosts.md": "th/03-engine-hosts.md",
+    "harmony-th-04-phone-control.md": "th/04-phone-control.md",
+    "harmony-th-06-pets.md": "th/06-pets.md",
+    "harmony-th-07-sharing.md": "th/07-sharing.md",
+    "harmony-th-08-plugins.md": "th/08-plugins.md",
+    "harmony-th-09-appearance.md": "th/09-appearance.md",
+    "harmony-th-10-settings.md": "th/10-settings.md",
+    "harmony-th-11-faq.md": "th/11-faq.md",
+    "harmony-th-16-terminal.md": "th/16-terminal.md",
+    "harmony-th-18-schedules.md": "th/18-schedules.md",
+    "harmony-th-19-companion.md": "th/19-companion.md"
   }
 }

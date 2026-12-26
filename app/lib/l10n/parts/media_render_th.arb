@@ -1,0 +1,7 @@
+{
+  "mediaImageLoading": "กำลังโหลดรูปภาพ",
+  "mediaImageReload": "โหลดรูปใหม่",
+  "mediaImageReloadHint": "อ่านไฟล์ซ้ำเท่านั้น ไม่ได้สร้างใหม่และไม่เสียค่าใช้จ่าย",
+  "mediaVideoNoPoster": "แตะเพื่อเล่นวิดีโอ",
+  "mediaSavedFilesCount": "บันทึก {count} ไฟล์ลงอัลบั้มแล้ว"
+}

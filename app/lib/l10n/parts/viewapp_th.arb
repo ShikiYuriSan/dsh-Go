@@ -1,0 +1,22 @@
+{
+  "viewAppUntitled": "มินิแอป",
+  "viewAppStreaming": "กำลังเขียนมินิแอป",
+  "viewAppWriting": "กำลังเขียน",
+  "viewAppLines": "{count} บรรทัด",
+  "viewAppIncomplete": "มินิแอปยังเขียนไม่เสร็จ",
+  "viewAppTooLarge": "มินิแอปนี้มีขนาด {size} KB เกินขีดจำกัด {limit} KB จึงไม่ได้รัน",
+  "viewAppUnsupported": "อุปกรณ์นี้รันมินิแอปไม่ได้ ด้านล่างคือซอร์สโค้ด",
+  "viewAppStarting": "กำลังเปิดมินิแอป",
+  "viewAppTapToRun": "แตะเพื่อรัน",
+  "viewAppInFullscreen": "กำลังรันแบบเต็มจอ",
+  "viewAppFullscreen": "เต็มจอ",
+  "viewAppReload": "รันอีกครั้ง",
+  "viewAppSource": "ซอร์สโค้ด",
+  "viewAppClosed": "หยุดมินิแอปแล้ว",
+  "viewAppErrors": "{count} ข้อผิดพลาด",
+  "viewAppFix": "ให้ AI แก้ไข",
+  "viewAppFixMessage": "มินิแอป “{title}” รันแล้วเกิดข้อผิดพลาด:\n{errors}\nช่วยแก้ไขแล้วส่ง dsh-app ฉบับสมบูรณ์กลับมาอีกครั้ง",
+  "viewAppOpenLink": "เปิด {host} ในเบราว์เซอร์ไหม?",
+  "viewAppOk": "ตกลง",
+  "viewAppLeft": "มินิแอปพยายามออกจากหน้าของตัวเอง จึงโหลดใหม่แล้ว"
+}

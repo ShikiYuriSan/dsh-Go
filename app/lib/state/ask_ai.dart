@@ -17,6 +17,7 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../l10n/l10n.dart';
@@ -102,10 +103,20 @@ typedef GuidePageReader = Future<String> Function(String asset);
 
 final guidePageReaderProvider = Provider<GuidePageReader>((ref) => rootBundle.loadString);
 
+/// The language folder of `docs/guide/` for [locale]: Chinese and Thai have
+/// their own pages; every other locale falls back to English.
+String guideLocaleFor(Locale locale) => switch (locale.languageCode) {
+  'zh' => 'zh',
+  'th' => 'th',
+  _ => 'en',
+};
+
 /// The asset of a guide [page] (`04-phone-control`): flat in the skill's
 /// asset folder, prefixed with the language (tool/guide_sync.py).
-String guidePageAsset(String page, {required bool english}) =>
-    'assets/skills/$guideSkillName/${english ? 'en' : 'zh'}-$page.md';
+String guidePageAsset(String page, {bool? english, String? locale}) {
+  final lang = locale ?? (english == null ? guideLocaleFor(AppLocale.current) : (english ? 'en' : 'zh'));
+  return 'assets/skills/$guideSkillName/$lang-$page.md';
+}
 
 /// The attachment's name: `dsh-go-guide-phone-control.md`.
 String guideAttachmentName(String page) => '$guideSkillName-${page.replaceFirst(RegExp(r'^\d+-'), '')}.md';
@@ -141,7 +152,7 @@ Future<ComposeRequest> askAiQuestionRequest(
     case GuideRoute.attachment:
       final String page;
       try {
-        page = await read(guidePageAsset(guidePage, english: english ?? AppLocale.usesEnglishFallback));
+        page = await read(guidePageAsset(guidePage, english: english));
       } catch (_) {
         return fallback;
       }

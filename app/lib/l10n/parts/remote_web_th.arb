@@ -1,0 +1,16 @@
+{
+  "remoteWebTitle": "DSH Web",
+  "remoteWebOpening": "กำลังเปิด DSH Web…",
+  "remoteWebFailed": "เปิด DSH Web ไม่ได้",
+  "remoteWebRefresh": "รีเฟรชหน้าแรก",
+  "remoteWebBusy": "ขณะนี้มีผู้ใช้งานจำนวนมาก ลองใหม่ภายหลัง",
+  "remoteWebPairingRequired": "สิทธิ์การเชื่อมต่อหมดอายุ เชื่อมต่อใหม่หรือจับคู่โฮสต์อีกครั้ง",
+  "remoteWebHostNotReady": "หน้าเว็บของโฮสต์ยังไม่พร้อม เปิดใช้งาน DSH Web และอัปเดตปลั๊กอิน Remote เป็นเวอร์ชัน 0.6.6 ขึ้นไป",
+  "remoteWebReconnect": "การเชื่อมต่อหลุด เชื่อมต่อโฮสต์ใหม่ก่อนเปิดอีกครั้ง",
+  "remoteWebUnsafeUrl": "ยืนยันที่อยู่เว็บไม่ได้ จึงหยุดเปิดไว้ ตรวจสอบการตั้งค่าโฮสต์",
+  "remoteWebExchangeRejected": "ยืนยันสิทธิ์การเข้าถึงไม่ผ่าน ลองใหม่อีกครั้ง",
+  "remoteWebSessionExpired": "การเชื่อมต่อหน้าเว็บหมดอายุ ลองใหม่อีกครั้ง",
+  "remoteWebPlatformUnavailable": "แพลตฟอร์มนี้ยังไม่รองรับทางเข้าหน้าเว็บนี้ ใช้อินเทอร์เฟซระยะไกลแบบเนทีฟแทน",
+  "remoteWebTryAgain": "เปิดหน้าเว็บไม่ได้ชั่วคราว ตรวจสอบการเชื่อมต่อโฮสต์แล้วลองใหม่",
+  "remoteWebUnavailable": "เปิดไม่ได้ชั่วคราว ลองใหม่ภายหลัง"
+}

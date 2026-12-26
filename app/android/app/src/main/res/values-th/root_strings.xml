@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_confirm_title">DSH Go · ยืนยันสิทธิ์ Root (UID 0)</string>
+    <string name="root_confirm_allow_once">อนุญาตครั้งนี้</string>
+    <string name="root_confirm_reject">ปฏิเสธ</string>
+    <string name="root_confirm_remaining">เหลืออีก %1$d วินาที · ถ้าไม่ตอบจะปฏิเสธอัตโนมัติ</string>
+    <string name="root_confirm_exec">ผู้เรียก: %1$s\nสิทธิ์: UID 0 (root)\nคำสั่งที่จะรัน:\n\n%2$s</string>
+    <string name="root_confirm_fs_op">ผู้เรียก: %1$s\nสิทธิ์: UID 0 (root)\nการทำงาน: %2$s\nเป้าหมาย: %3$s</string>
+    <string name="root_confirm_fs_write">ผู้เรียก: %1$s\nสิทธิ์: UID 0 (root)\nเขียนข้อมูล %2$d ไบต์ไปที่:\n%3$s</string>
+    <string name="root_confirm_channel">ยืนยันการทำงาน Root</string>
+    <string name="root_confirm_notify_title">DSH Go · คำขอ Root รอการยืนยัน</string>
+    <string name="root_confirm_notify_text">แตะเพื่อเปิด DSH Go และตรวจสอบคำขอ UID 0 จาก %1$s</string>
+    <string name="root_session_channel">เซสชัน Root แบบจำกัดเวลา</string>
+    <string name="root_session_notify_title">DSH Go · เซสชัน Root แบบจำกัดเวลากำลังทำงาน</string>
+    <string name="root_session_notify_text">แตะเพื่อเปิด DSH Go เพื่อจัดการหรือล็อกสิทธิ์ Root</string>
+    <string name="root_session_notify_stop">ล็อกทันที</string>
+</resources>

@@ -18733,6 +18733,9 @@ class L10nEs extends L10n {
   String get localeKo => '한국어';
 
   @override
+  String get localeTh => 'ไทย';
+
+  @override
   String get localEnvChooseTitle => '¿Dónde debe ejecutarse DSH?';
 
   @override

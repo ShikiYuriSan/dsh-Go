@@ -16,6 +16,7 @@ enum AppLocalizer {
     if lower.hasPrefix("ru") { return "ru" }
     if lower.hasPrefix("es") { return "es" }
     if lower.hasPrefix("ko") { return "ko" }
+    if lower.hasPrefix("th") { return "th" }
     if lower.hasPrefix("en") { return "en" }
     return nil
   }

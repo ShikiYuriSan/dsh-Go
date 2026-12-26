@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_new_chat">แชตใหม่</string>
+    <string name="shortcut_voice_input">ป้อนด้วยเสียง</string>
+    <string name="tile_new_chat">แชตใหม่</string>
+</resources>

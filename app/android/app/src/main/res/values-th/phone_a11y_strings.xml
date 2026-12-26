@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_a11y_label">DSH ควบคุมมือถือ</string>
+    <string name="phone_a11y_description">ทำงานเฉพาะตอนที่คุณสั่งให้ DSH จัดการบางอย่างบนมือถือ โดยจะอ่านข้อความบนหน้าจอปัจจุบัน (และถ่ายภาพหน้าจอเมื่อจำเป็น) แล้วแตะ พิมพ์ และปัดตามคำสั่ง เนื้อหาหน้าจอจะส่งไปยังโมเดล DeepSeek ที่คุณเลือกไว้ใน DSH ระหว่างทำงานจะมีแถบด้านบนหน้าจอให้พัก หยุด หรือสั่งปรับทิศทางได้ตลอดเวลา การกระทำอย่างการส่งข้อความ ชำระเงิน หรือลบข้อมูลจะถามคุณก่อนเสมอ DSH จะไม่กรอกรหัสผ่านหรือรหัสยืนยัน ไม่ชำระเงินแทนคุณ และไม่เปลี่ยนการตั้งค่าระบบหรือสิทธิ์ใดๆ</string>
+    <string name="overlay_ball_running">DSH กำลังใช้มือถือ แตะเพื่อขยาย กดค้างเพื่อหยุด</string>
+    <string name="overlay_ball_paused">พักไว้ชั่วคราว แตะเพื่อขยาย กดค้างเพื่อหยุด</string>
+    <string name="overlay_ball_waiting">DSH กำลังรอคุณยืนยัน แตะเพื่อขยาย</string>
+    <string name="overlay_ball_stopped">หยุดแล้ว</string>
+    <string name="overlay_collapse">ซ่อนรายละเอียด</string>
+    <string name="overlay_expand">แสดงรายละเอียด</string>
+    <string name="overlay_fold">ย่อเป็นลูกบอล</string>
+    <string name="overlay_fold_row">ย่อเป็นลูกบอล</string>
+    <string name="overlay_hold_hint">กดปุ่มพักหรือลูกบอลค้างไว้ 1 วินาทีเพื่อหยุด</string>
+    <string name="overlay_thought">สิ่งที่ DSH กำลังคิด</string>
+    <string name="overlay_stop_description">หยุดการทำงานของ DSH</string>
+    <string name="overlay_back_description">กลับไปที่ DSH Go</string>
+    <string name="overlay_stop_row">หยุด</string>
+    <string name="overlay_step">ขั้นตอนที่ %1$d</string>
+    <string name="overlay_dsh_working">DSH กำลังทำงาน</string>
+    <string name="overlay_screen_view">หน้าจอพื้นหลัง (ดูได้อย่างเดียว) แตะเพื่อปรับขนาด</string>
+    <string name="overlay_screen_minimize">ย่อหน้าจอพื้นหลัง</string>
+    <string name="overlay_screen_restore">ย่อหน้าจอพื้นหลังอยู่ แตะเพื่อขยาย</string>
+    <string name="overlay_move_left">ย้ายไปด้านซ้าย</string>
+    <string name="overlay_move_centre">ย้ายไปตรงกลาง</string>
+    <string name="overlay_move_right">ย้ายไปด้านขวา</string>
+    <string name="overlay_paused_short">พักไว้</string>
+    <string name="overlay_waiting">รอคุณยืนยันด้านล่าง</string>
+    <string name="overlay_waived">ไม่ต้องขออนุมัติ</string>
+    <string name="overlay_meta_separator">" · "</string>
+    <string name="overlay_unlocks_review">ตรวจสอบ</string>
+    <string name="overlay_unlock_system">การตั้งค่าระบบ</string>
+    <string name="overlay_unlock_secrets">รหัสผ่านและรหัสยืนยัน</string>
+    <string name="overlay_unlock_own_app">ตัวแอป DSH Go เอง</string>
+    <string name="overlay_list_separator">", "</string>
+    <string name="overlay_preview_waiting">กำลังรอหน้าจอพื้นหลัง…</string>
+    <string name="overlay_preview_protected">หน้าจอนี้มีการป้องกัน ซ่อนตัวอย่างไว้แล้ว</string>
+    <string name="overlay_preview_unavailable">ดูตัวอย่างหน้าจอพื้นหลังไม่ได้ในตอนนี้</string>
+    <string name="overlay_control_rejected">งานไม่ยอมรับคำสั่งควบคุมนี้</string>
+    <string name="overlay_steer_rejected">ส่งไม่สำเร็จ งานนี้ไม่รับข้อความแทรกแล้ว แต่เก็บข้อความที่คุณพิมพ์ไว้ให้</string>
+    <string name="overlay_preview_in_use">กำลังดูตัวอย่างงานอื่นอยู่</string>
+    <string name="background_parallel_limit_invalid">เลือกจำนวนงานพื้นหลังเป็น 1, 2 หรือ 3</string>
+    <string name="background_parallel_limit_save_failed">บันทึกจำนวนงานพื้นหลังสูงสุดไม่สำเร็จ ลองใหม่อีกครั้ง</string>
+</resources>

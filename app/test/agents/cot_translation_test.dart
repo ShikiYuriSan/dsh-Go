@@ -153,7 +153,7 @@ void main() {
   });
 
   test('non-Chinese targets offer translation for foreign text and skip own script', () {
-    for (final target in ['en', 'ru', 'ja', 'ko', 'es']) {
+    for (final target in ['en', 'ru', 'ja', 'ko', 'es', 'th']) {
       expect(reasoningNeedsTranslation('先检查设置。', target), isTrue, reason: target);
     }
     expect(reasoningNeedsTranslation('まず設定を確認します。', 'ja'), isFalse);
@@ -162,5 +162,7 @@ void main() {
     expect(reasoningNeedsTranslation('Let me check the settings first.', 'ko'), isTrue);
     expect(reasoningNeedsTranslation('Сначала проверю настройки.', 'ru'), isFalse);
     expect(reasoningNeedsTranslation('Let me check the settings first.', 'ru'), isTrue);
+    expect(reasoningNeedsTranslation('ขอตรวจสอบการตั้งค่าก่อน', 'th'), isFalse);
+    expect(reasoningNeedsTranslation('Let me check the settings first.', 'th'), isTrue);
   });
 }

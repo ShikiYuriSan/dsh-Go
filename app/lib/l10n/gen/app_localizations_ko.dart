@@ -17764,6 +17764,9 @@ class L10nKo extends L10n {
   String get localeKo => '한국어';
 
   @override
+  String get localeTh => 'ไทย';
+
+  @override
   String get localEnvChooseTitle => 'DSH를 어디에서 실행할까요?';
 
   @override

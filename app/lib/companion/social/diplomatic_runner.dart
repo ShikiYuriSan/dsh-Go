@@ -469,6 +469,7 @@ String _visitLanguageRule(String lang, {required bool asyncVisit}) {
     'ru' => 'Russian',
     'es' => 'Spanish',
     'ko' => 'Korean',
+    'th' => 'Thai',
     _ => 'English',
   };
   return asyncVisit

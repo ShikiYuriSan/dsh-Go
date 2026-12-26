@@ -1,0 +1,13 @@
+{
+  "setupAppearanceTitle": "เลือกรูปลักษณ์",
+  "setupAppearanceMessage": "เปลี่ยนได้ทุกเมื่อในการตั้งค่า",
+  "setupLightMode": "โหมดเบาเครื่อง",
+  "setupCapsulePreparing": "กำลังเตรียมสภาพแวดล้อมรันไทม์",
+  "setupCapsuleProgress": "รันไทม์ {percent}%",
+  "setupCapsuleProgressSemantics": "กำลังเตรียมสภาพแวดล้อมรันไทม์ เสร็จแล้ว {percent}%",
+  "setupCapsuleReady": "รันไทม์พร้อมใช้งานแล้ว",
+  "setupCapsuleFailed": "ติดตั้งไม่สำเร็จ",
+  "setupWaitingBody": "พร้อมแล้วจะเข้าใช้งานให้อัตโนมัติ",
+  "setupNotifyWhenDone": "เสร็จแล้วจะแจ้งเตือนให้ทราบ",
+  "setupAwaitSignIn": "พร้อมแล้วจะเปิดหน้าเข้าสู่ระบบ DeepSeek ให้อัตโนมัติ"
+}

@@ -243,7 +243,7 @@ void main() {
     expect(both.resolve('en'), 'Hello');
     expect(both.resolve('zh'), '你好');
     expect(both.resolve('zh-CN'), '你好');
-    for (final code in const ['ja', 'ru', 'es', 'ko']) {
+    for (final code in const ['ja', 'ru', 'es', 'ko', 'th']) {
       expect(both.resolve(code), 'Hello', reason: code);
     }
     expect(both.resolve(null), '你好');
@@ -253,7 +253,7 @@ void main() {
     const named = ThemePack(id: 'demo', name: '示例', titleZh: '示例主题', titleEn: 'Demo Theme');
     expect(named.displayName('zh'), '示例主题');
     expect(named.displayName('zh-CN'), '示例主题');
-    for (final code in const ['en', 'ja', 'ru', 'es', 'ko']) {
+    for (final code in const ['en', 'ja', 'ru', 'es', 'ko', 'th']) {
       expect(named.displayName(code), 'Demo Theme', reason: code);
     }
     expect(named.displayName(), '示例');

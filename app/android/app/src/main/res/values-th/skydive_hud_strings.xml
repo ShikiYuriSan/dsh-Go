@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="skydive_hud_connecting">กำลังเชื่อมต่อ</string>
+    <string name="skydive_hud_reconnecting">กำลังเชื่อมต่อใหม่</string>
+    <string name="skydive_hud_reconnect_attempt">กำลังเชื่อมต่อใหม่ %1$d/%2$d</string>
+    <string name="skydive_hud_paused">พักไว้เพื่อความปลอดภัย</string>
+    <string name="skydive_hud_steps">ทำไปแล้ว %1$d ขั้นตอน</string>
+    <string name="skydive_hud_waiting">รอคุณยืนยัน</string>
+    <string name="skydive_hud_confirm">อนุญาตให้ Skydive ทำต่อไหม?</string>
+    <string name="skydive_hud_deny">ปฏิเสธ</string>
+    <string name="skydive_hud_allow">อนุญาต</string>
+    <string name="skydive_hud_mute">ปิดไมโครโฟน</string>
+    <string name="skydive_hud_unmute">เปิดไมโครโฟน</string>
+    <string name="skydive_hud_clear">ล้างเครื่องหมาย</string>
+    <string name="skydive_hud_reply">สั่งเพิ่มเติม</string>
+    <string name="skydive_hud_draft">พิมพ์คำสั่งเพิ่มเติม…</string>
+    <string name="skydive_hud_failed">ส่งไม่สำเร็จ แต่เก็บข้อความร่างไว้ตรงนี้แล้ว</string>
+</resources>

@@ -1,5 +1,5 @@
 <p align="center">
-  <b>English</b> · <a href="README.zh.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
+  <b>English</b> · <a href="README.zh.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a> · <a href="README.th.md">ไทย</a>
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@
 - **Native chat:** Steer or queue messages mid-run, flip between the native UI and official Web UI on the same session, render interactive cards and HTML mini-apps, or use voice input and live voice calls.
 - **Plugins and MCP:** Built-in Plugin Market, connectors for Feishu, WeCom, DingTalk, Notion, and Linear, plus native MCP server management (with import from Codex and Claude Code).
 - **Phone control:** Optional on-device automation (Android Accessibility / Shizuku, iOS CoreDevice / XCTest, HarmonyOS system actions). Sensitive steps like passwords and payments stay blocked by default.
-- **Sharing, Tavern, and 6 languages:** Share cards, end-to-end encrypted web replays, a SillyTavern-compatible **Tavern**, and native UI in English, 简体中文, 日本語, Русский, 한국어, and Español.
+- **Sharing, Tavern, and 7 languages:** Share cards, end-to-end encrypted web replays, a SillyTavern-compatible **Tavern**, and native UI in English, 简体中文, 日本語, Русский, 한국어, Español, and ไทย.
 
 ## Install
 

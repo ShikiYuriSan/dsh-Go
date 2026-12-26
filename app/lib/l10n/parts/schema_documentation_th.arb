@@ -1,0 +1,7 @@
+{
+  "schemaDocumentationTitle": "คำอธิบายฟิลด์",
+  "schemaDocumentationOverview": "ภาพรวม",
+  "schemaDocumentationEach": "แต่ละรายการ",
+  "schemaDocumentationPosition": "รายการที่ {position}",
+  "schemaDocumentationOption": "ตัวเลือก {option}"
+}

@@ -1,0 +1,9 @@
+{
+  "nearbyThisChat": "แชตนี้",
+  "nearbyPermissionTitle": "สิทธิ์ของแชตนี้",
+  "nearbyNewChatDefault": "ค่าเริ่มต้นแชตใหม่: {name}",
+  "nearbySetAsDefault": "ตั้งเป็นค่าเริ่มต้นแชตใหม่",
+  "nearbyManageModels": "จัดการโมเดล",
+  "nearbyPermissionPill": "สิทธิ์ของแชตนี้: {name}",
+  "nearbyChange": "เปลี่ยน"
+}

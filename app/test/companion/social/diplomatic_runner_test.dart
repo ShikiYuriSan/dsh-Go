@@ -337,6 +337,7 @@ void main() {
       ('ru', 'Russian'),
       ('es', 'Spanish'),
       ('ko', 'Korean'),
+      ('th', 'Thai'),
     ]) {
       final systems = <String>[];
       final runner = DiplomaticRunner(({required system, required input, required maxTokens, cancelled}) async {

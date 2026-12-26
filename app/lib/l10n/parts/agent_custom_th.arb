@@ -1,0 +1,17 @@
+{
+  "agentCustomTitle": "Agent แบบกำหนดเอง",
+  "agentCustomIntro": "เพิ่ม Agent บรรทัดคำสั่งที่รองรับ ACP ได้ทั้งหมด โดยจะทำงานบนโฮสต์นี้",
+  "agentCustomEmpty": "ยังไม่มี Agent แบบกำหนดเอง",
+  "agentCustomAdd": "เพิ่ม Agent",
+  "agentCustomAdding": "กำลังเพิ่ม…",
+  "agentCustomLoadFailed": "โหลด Agent แบบกำหนดเองไม่สำเร็จ",
+  "agentCustomPresets": "ใช้บ่อย",
+  "agentCustomCommand": "คำสั่ง",
+  "agentCustomCommandHelper": "ทำงานบนโฮสต์ ต้องติดตั้งไว้บนโฮสต์ก่อน",
+  "agentCustomRuns": "คำสั่งที่จะรัน",
+  "agentCustomCopyCommand": "คัดลอกคำสั่ง",
+  "agentCustomRemoveTitle": "ลบ “{name}” ออกไหม?",
+  "agentCustomRemoveBody": "แค่เอาออกจากรายการ Agent ของโฮสต์นี้ ตัวโปรแกรมยังติดตั้งอยู่เหมือนเดิม",
+  "agentCustomRemoveFailed": "ลบไม่สำเร็จ: {detail}",
+  "agentCustomEntryHint": "เพิ่ม Agent บรรทัดคำสั่งที่รองรับ ACP"
+}

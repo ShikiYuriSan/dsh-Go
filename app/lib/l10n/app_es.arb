@@ -5399,6 +5399,7 @@
   "localeRu": "Русский",
   "localeEs": "Español",
   "localeKo": "한국어",
+  "localeTh": "ไทย",
   "localEnvChooseTitle": "¿Dónde debe ejecutarse DSH?",
   "localEnvChooseMessage": "Puedes cambiarlo más tarde en Ajustes",
   "localEnvThisPhoneDetail": "{storage} MB de almacenamiento · {memory} MB de memoria",

@@ -1,0 +1,18 @@
+{
+  "voiceScribeReadFailed": "อ่านการตั้งค่าเสียงไม่สำเร็จ ลองใหม่",
+  "voiceScribeSavedReadFailed": "บันทึกแล้ว รีเฟรชเพื่อดูการตั้งค่าล่าสุด",
+  "voiceScribeSaveUnconfirmed": "ยืนยันการบันทึกไม่สำเร็จ รีเฟรชหรือลองใหม่",
+  "voiceScribeTitle": "การตั้งค่าเสียง",
+  "voiceScribePolishPrompt": "Prompt เกลาข้อความ",
+  "voiceScribeLanguage": "ภาษาที่รู้จำ",
+  "voiceScribeRefresh": "รีเฟรช",
+  "voiceScribeHostChanged": "การเชื่อมต่อเปลี่ยนไปแล้ว เปิดใหม่เพื่อดำเนินการต่อ",
+  "voiceScribeUnsupported": "การเชื่อมต่อนี้ยังไม่รองรับการตั้งค่าเสียง",
+  "voiceScribePluginDefault": "ค่าเริ่มต้น",
+  "voiceScribeBuiltInPrompt": "Prompt ในตัว",
+  "voiceScribeProviders": "บริการรู้จำเสียง",
+  "voiceScribeKeySet": "ตั้งคีย์แล้ว",
+  "voiceScribeNoKey": "ยังไม่มีคีย์",
+  "voiceScribeHotwords": "คำสำคัญ",
+  "voiceScribeHotwordRules": "{count} กฎ"
+}

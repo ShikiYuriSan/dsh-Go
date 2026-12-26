@@ -1,0 +1,22 @@
+{
+  "viewUiTimerStart": "เริ่ม",
+  "viewUiTimerPause": "พัก",
+  "viewUiTimerResume": "ทำต่อ",
+  "viewUiTimerReset": "รีเซ็ต",
+  "viewUiTimerPaused": "พักอยู่",
+  "viewUiTimerDone": "หมดเวลา",
+  "viewUiTimerDays": "{count, plural, other{วัน}}",
+  "viewUiTimerLeftTitle": "นับถอยหลัง",
+  "viewUiTimerSinceTitle": "ผ่านมาแล้ว",
+  "viewUiTimerLeft": "เหลืออีก {days} วัน {rest}",
+  "viewUiTimerSince": "ผ่านมา {days} วัน {rest}",
+  "viewUiTimerUntil": "การนับถอยหลังต้องระบุเวลาที่อ่านได้ (เช่น 2026-12-31T00:00:00+08:00)",
+  "viewUiTimerSeconds": "ระยะเวลาของตัวจับเวลาต้องอยู่ระหว่าง 1 วินาทีถึง 1 วัน",
+  "viewUiSummaryTimer": "จับเวลา: {value}",
+  "viewUiChecklistFirst": "แสดงเฉพาะ {limit} รายการแรก",
+  "viewUiChecklistProgress": "{done}/{total}",
+  "viewUiChecklistAllDone": "เสร็จครบแล้ว",
+  "viewUiChecklistClear": "ล้างเครื่องหมายถูก",
+  "viewUiSummaryChecklist": "เช็กลิสต์: {value}",
+  "viewUiSummaryApp": "[มินิแอป] {value}"
+}

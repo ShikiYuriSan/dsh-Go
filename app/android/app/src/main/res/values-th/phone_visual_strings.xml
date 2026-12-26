@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_log_coordinate">ท่าทางพิกัด %1$s · %2$s</string>
+    <string name="phone_confirm_coordinate_long">กดค้างที่ (%2$s, %3$s) บนภาพหน้าจอใน “%1$s”</string>
+    <string name="phone_confirm_coordinate_swipe">ปัดจาก (%2$d,%3$d) ไป (%4$d,%5$d) ใน “%1$s” นาน %6$d ms</string>
+    <string name="phone_status_coordinate">ทำท่าทางบนภาพหน้าจอ</string>
+</resources>

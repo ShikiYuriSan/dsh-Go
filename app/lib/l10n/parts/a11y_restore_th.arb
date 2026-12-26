@@ -1,0 +1,18 @@
+{
+  "a11yRestoreTitle": "กู้คืนการช่วยการเข้าถึงอัตโนมัติ",
+  "searchKwA11yRestore": "การช่วยการเข้าถึง,กู้คืน,เชื่อมต่อใหม่,กู้คืนอัตโนมัติ,หลุด,อนุญาต,สิทธิ์,ADB,Shizuku,Sui,root",
+  "a11yRestoreNeedsGrant": "ต้องอนุญาตสิทธิ์",
+  "a11yRestoreNotice": "เมื่อเปิดไว้ หากการช่วยการเข้าถึงถูกปิดในตั้งค่าระบบ แอปจะเปิดกลับให้อัตโนมัติ ถ้าจะหยุดควบคุมมือถือ ให้ปิดใน DSH Go แทน",
+  "a11yRestoreForceStop": "หากแอปถูกบังคับหยุด ต้องเปิด DSH Go ใหม่บริการจึงจะกลับมาทำงาน",
+  "a11yRestoreGrant": "อนุญาตและเปิดใช้งาน",
+  "a11yRestoreGrantShizuku": "ให้สิทธิ์ผ่าน Shizuku",
+  "a11yRestoreGrantShizukuPermission": "อนุญาต Shizuku ก่อน แล้วค่อยให้สิทธิ์",
+  "a11yRestoreGrantAdb": "ให้สิทธิ์ผ่าน ADB เชื่อมตรง",
+  "a11yRestoreRootNote": "ใช้การเชื่อมต่อ root ที่อนุญาตไว้แล้ว เพื่อมอบสิทธิ์นี้เพียงอย่างเดียว",
+  "a11yRestoreSetup": "ตั้งค่า Shizuku หรือการแก้ไขข้อบกพร่องแบบไร้สาย",
+  "a11yRestoreWaiting": "กดอนุญาตคำขอใน Shizuku",
+  "a11yRestoreWaitingSui": "กดอนุญาตคำขอใน Sui",
+  "a11yRestoreComputer": "หรือต่อคอมพิวเตอร์แล้วรันคำสั่งนี้ครั้งเดียว:",
+  "a11yRestoreCopy": "คัดลอกคำสั่งให้สิทธิ์",
+  "a11yRestoreCopied": "คัดลอกคำสั่งแล้ว"
+}

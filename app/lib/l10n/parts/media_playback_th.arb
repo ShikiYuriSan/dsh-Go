@@ -1,0 +1,8 @@
+{
+  "mediaVideoLoading": "กำลังโหลดวิดีโอ…",
+  "mediaVideoCannotPlay": "เล่นวิดีโอนี้ในแอปไม่ได้ ลองใหม่หรือเปิดในแอปอื่น",
+  "mediaVideoUnsupported": "รุ่นนี้ยังไม่รองรับการเล่นวิดีโอในแอป บันทึกเก็บไว้หรือเปิดในแอปอื่นแทน",
+  "mediaVideoPlay": "เล่น",
+  "mediaVideoPause": "หยุดชั่วคราว",
+  "mediaVideoSaveFailed": "บันทึกวิดีโอไม่สำเร็จ ลองใหม่อีกครั้ง"
+}

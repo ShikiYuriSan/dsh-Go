@@ -5399,6 +5399,7 @@
   "localeRu": "Русский",
   "localeEs": "Español",
   "localeKo": "한국어",
+  "localeTh": "ไทย",
   "localEnvChooseTitle": "DSHをどこで実行しますか？",
   "localEnvChooseMessage": "あとから設定で変更できます",
   "localEnvThisPhoneDetail": "ストレージ約 {storage} MB · メモリ約 {memory} MB",

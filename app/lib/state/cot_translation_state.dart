@@ -68,10 +68,11 @@ bool reasoningNeedsTranslation(String text, String target) {
   // distinguished from Chinese by script alone.
   final cjk = _reasoningHan.allMatches(text).length;
   final words = _reasoningLatinWords.allMatches(text).length;
-  if (lang == 'ja' || lang == 'ko' || lang == 'ru') {
+  if (lang == 'ja' || lang == 'ko' || lang == 'ru' || lang == 'th') {
     final own = switch (lang) {
       'ja' => _reasoningKana,
       'ko' => _reasoningHangul,
+      'th' => _reasoningThai,
       _ => _reasoningCyrillic,
     };
     if (_reasoningOtherLetters.allMatches(text).any((m) => !own.hasMatch(m.group(0)!))) return true;
@@ -125,6 +126,7 @@ final _reasoningHan = RegExp(r'\p{Script=Han}', unicode: true);
 final _reasoningKana = RegExp(r'\p{Script=Hiragana}|\p{Script=Katakana}', unicode: true);
 final _reasoningHangul = RegExp(r'\p{Script=Hangul}', unicode: true);
 final _reasoningCyrillic = RegExp(r'\p{Script=Cyrillic}', unicode: true);
+final _reasoningThai = RegExp(r'\p{Script=Thai}', unicode: true);
 final _reasoningLatinWords = RegExp(r'\p{Script=Latin}+', unicode: true);
 // A short word can start a phrase ('I see'); a row of one-letter variables cannot.
 final _reasoningLatinPhrase = RegExp(r'\p{Script=Latin}[ \t]+\p{Script=Latin}{2}', unicode: true);

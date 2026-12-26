@@ -1,0 +1,9 @@
+{
+  "desktopWindowTrayHardwareRender": "คืนค่าเรนเดอร์ด้วยฮาร์ดแวร์แล้วรีสตาร์ต",
+  "desktopWindowTrayOpen": "เปิด",
+  "desktopWindowTrayPair": "จับคู่มือถือ",
+  "desktopWindowTrayQuit": "ออก",
+  "desktopWindowTraySoftwareRender": "รีสตาร์ตด้วยซอฟต์แวร์เรนเดอร์",
+  "desktopWindowTrayTip": "DSH Go",
+  "desktopWindowTrayCheckUpdate": "ตรวจหาอัปเดต"
+}

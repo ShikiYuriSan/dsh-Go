@@ -1,0 +1,10 @@
+{
+  "fileImageName": "รูปภาพ",
+  "fileSharedText": "ข้อความที่แชร์.txt",
+  "fileChatFallback": "แชต",
+  "fileUploadToHost": "ส่งไฟล์ไปคอมพิวเตอร์",
+  "fileUploadToHostHint": "ใส่ไว้ในพื้นที่ทำงานของแชตนี้บนคอมพิวเตอร์ โดยไม่บีบอัดไฟล์ต้นฉบับ",
+  "fileUploadProgress": "กำลังส่ง {done}/{total}: {name}",
+  "fileUploadDone": "ส่งไปคอมพิวเตอร์แล้ว: {names}",
+  "fileUploadFailed": "ส่งไฟล์ไปคอมพิวเตอร์ไม่สำเร็จ"
+}

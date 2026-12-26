@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="companion_widget_label">ห้องเพื่อนคู่ใจ</string>
+    <string name="companion_widget_description">เธออยู่บนหน้าจอหลัก แตะเพื่อไปหาเธอ</string>
+    <string name="companion_widget_name">สาวน้อยวาฬ</string>
+    <string name="companion_widget_waiting">รอคุณอยู่ในห้อง</string>
+    <string name="companion_widget_asleep">หลับอยู่</string>
+</resources>

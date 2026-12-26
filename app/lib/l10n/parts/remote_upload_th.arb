@@ -1,0 +1,9 @@
+{
+  "stateWorkspaceFilesHint": "ไฟล์ที่อัปโหลดไปยังพื้นที่ทำงานปัจจุบัน:",
+  "stateRemoteUploadNameInvalid": "โฮสต์ไม่รองรับชื่อไฟล์นี้ ลบอักขระพิเศษหรือย่อชื่อให้สั้นลงแล้วลองใหม่",
+  "stateRemoteUploadWorkspaceUnavailable": "แชตนี้ไม่มีไดเรกทอรีทำงานที่เขียนไฟล์ได้",
+  "stateRemoteUploadWorkspaceChanged": "ไดเรกทอรีทำงานเปลี่ยนไป ตรวจสอบให้แน่ใจก่อนอัปโหลดใหม่",
+  "stateRemoteUploadLimit": "โฮสต์ปฏิเสธการอัปโหลด ตรวจสอบขนาดไฟล์หรือลองใหม่ภายหลัง",
+  "stateRemoteUploadUnsupported": "โฮสต์นี้ไม่รองรับการอัปโหลดไฟล์ อัปเดตปลั๊กอิน Remote บนโฮสต์แล้วเชื่อมต่อใหม่",
+  "stateRemoteUploadTooLarge": "ไฟล์ใหญ่เกินขีดจำกัดของโปรโตคอลอัปโหลดระยะไกล"
+}

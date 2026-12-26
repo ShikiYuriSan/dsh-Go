@@ -17,13 +17,14 @@ void main() {
   });
 
   group('AppLocale.resolve', () {
-    test('a fixed choice wins over the system for all 6 locales', () {
+    test('a fixed choice wins over the system for all 7 locales', () {
       expect(AppLocale.resolve(AppLocale.en, const [Locale('zh', 'CN')]), AppLocale.en);
       expect(AppLocale.resolve(AppLocale.zhCN, const [Locale('en', 'US')]), AppLocale.zhCN);
       expect(AppLocale.resolve(AppLocale.ja, const [Locale('zh', 'CN')]), AppLocale.ja);
       expect(AppLocale.resolve(AppLocale.ru, const [Locale('zh', 'CN')]), AppLocale.ru);
       expect(AppLocale.resolve(AppLocale.es, const [Locale('zh', 'CN')]), AppLocale.es);
       expect(AppLocale.resolve(AppLocale.ko, const [Locale('zh', 'CN')]), AppLocale.ko);
+      expect(AppLocale.resolve(AppLocale.th, const [Locale('zh', 'CN')]), AppLocale.th);
     });
 
     test('any Chinese system language is Chinese', () {
@@ -41,6 +42,7 @@ void main() {
       expect(AppLocale.resolve(null, const [Locale('ru', 'RU'), Locale('en')]), AppLocale.ru);
       expect(AppLocale.resolve(null, const [Locale('es', 'MX')]), AppLocale.es);
       expect(AppLocale.resolve(null, const [Locale('ko', 'KR')]), AppLocale.ko);
+      expect(AppLocale.resolve(null, const [Locale('th', 'TH')]), AppLocale.th);
       expect(AppLocale.resolve(null, const [Locale('fr'), Locale('zh')]), AppLocale.zhCN);
       expect(AppLocale.resolve(null, const [Locale('fr'), Locale('en')]), AppLocale.en);
       expect(AppLocale.resolve(null, const [Locale('fr'), Locale('de')]), AppLocale.en);
@@ -49,7 +51,7 @@ void main() {
   });
 
   group('AppLanguage', () {
-    test('parses all 7 options and defaults unknown values to system', () {
+    test('parses all 8 options and defaults unknown values to system', () {
       expect(AppLanguage.parse('system'), AppLanguage.system);
       expect(AppLanguage.parse('zh'), AppLanguage.zh);
       expect(AppLanguage.parse('en'), AppLanguage.en);
@@ -57,6 +59,7 @@ void main() {
       expect(AppLanguage.parse('ru'), AppLanguage.ru);
       expect(AppLanguage.parse('es'), AppLanguage.es);
       expect(AppLanguage.parse('ko'), AppLanguage.ko);
+      expect(AppLanguage.parse('th'), AppLanguage.th);
       expect(AppLanguage.parse('fr'), AppLanguage.system);
       expect(AppLanguage.parse(null), AppLanguage.system);
 
@@ -67,6 +70,7 @@ void main() {
       expect(AppLanguage.ru.locale, AppLocale.ru);
       expect(AppLanguage.es.locale, AppLocale.es);
       expect(AppLanguage.ko.locale, AppLocale.ko);
+      expect(AppLanguage.th.locale, AppLocale.th);
     });
   });
 
@@ -83,7 +87,7 @@ void main() {
     expect(appL10n.commonItemCount(3), '3 items');
     expect(appL10n.monthDay(DateTime(2026, 3, 5)), 'Mar 5');
 
-    for (final locale in const [AppLocale.ja, AppLocale.ru, AppLocale.es, AppLocale.ko]) {
+    for (final locale in const [AppLocale.ja, AppLocale.ru, AppLocale.es, AppLocale.ko, AppLocale.th]) {
       AppLocale.use(locale);
       expect(AppLocale.current, locale);
       expect(AppLocale.isChinese, isFalse);
@@ -104,16 +108,20 @@ void main() {
     expect(AppLocale.glyphLocaleFor(AppLocale.ko), const Locale('ko', 'KR'));
     expect(AppLocale.glyphLocaleFor(AppLocale.ru), isNull);
     expect(AppLocale.glyphLocaleFor(AppLocale.es), isNull);
+    expect(AppLocale.glyphLocaleFor(AppLocale.th), isNull);
 
     expect(AppType.desktopFamily('windows', locale: AppLocale.zhCN), 'Noto Sans SC');
     expect(AppType.desktopFamily('windows', locale: AppLocale.ja), 'Yu Gothic UI');
     expect(AppType.desktopFamily('windows', locale: AppLocale.ko), 'Malgun Gothic');
+    expect(AppType.desktopFamily('windows', locale: AppLocale.th), 'Leelawadee UI');
     expect(AppType.desktopFamily('windows', locale: AppLocale.ru), 'Segoe UI');
     expect(AppType.desktopFamily('windows', locale: AppLocale.es), 'Segoe UI');
     expect(AppType.desktopFallback('macos', locale: AppLocale.ja), contains('Hiragino Sans'));
     expect(AppType.desktopFallback('macos', locale: AppLocale.ko), contains('Apple SD Gothic Neo'));
+    expect(AppType.desktopFallback('macos', locale: AppLocale.th), contains('Thonburi'));
     expect(AppType.desktopFallback('linux', locale: AppLocale.ja), contains('Noto Sans CJK JP'));
     expect(AppType.desktopFallback('linux', locale: AppLocale.ko), contains('Noto Sans CJK KR'));
+    expect(AppType.desktopFallback('linux', locale: AppLocale.th), contains('Noto Sans Thai'));
   });
 
   test('Whale Island serif and italic drop subset fonts when useSubset is false', () {
@@ -144,6 +152,7 @@ void main() {
     expect(workshopTitleOf(meta, 'ru'), 'Rain');
     expect(workshopTitleOf(meta, 'es'), 'Rain');
     expect(workshopTitleOf(meta, 'ko'), 'Rain');
+    expect(workshopTitleOf(meta, 'th'), 'Rain');
   });
 
   testWidgets('context.l10n falls back to appL10n without the delegate', (tester) async {
@@ -161,7 +170,7 @@ void main() {
     expect(text, '取消');
   });
 
-  testWidgets('the language picker lists all 7 options and stores the choice', (tester) async {
+  testWidgets('the language picker lists all 8 options and stores the choice', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await tester.pumpWidget(
       ProviderScope(
@@ -177,7 +186,7 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('settings-language')));
     await tester.pumpAndSettle();
 
-    for (final label in const ['跟随系统', '简体中文', 'English', '日本語', 'Русский', 'Español', '한국어']) {
+    for (final label in const ['跟随系统', '简体中文', 'English', '日本語', 'Русский', 'Español', '한국어', 'ไทย']) {
       expect(find.text(label), findsWidgets, reason: label);
     }
 

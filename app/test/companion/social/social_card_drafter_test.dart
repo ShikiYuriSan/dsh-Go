@@ -341,6 +341,7 @@ void main() {
       ('ru', 'Russian'),
       ('es', 'Spanish'),
       ('ko', 'Korean'),
+      ('th', 'Thai'),
     ]) {
       final systems = <String>[];
       final draft = await ModelSocialCardDrafter(({required system, required input, required maxTokens, cancelled}) async {

@@ -15,7 +15,8 @@ enum AppLanguage {
   ja,
   ru,
   es,
-  ko;
+  ko,
+  th;
 
   /// The fixed locale, or null to follow the system languages.
   Locale? get locale => switch (this) {
@@ -26,6 +27,7 @@ enum AppLanguage {
     AppLanguage.ru => AppLocale.ru,
     AppLanguage.es => AppLocale.es,
     AppLanguage.ko => AppLocale.ko,
+    AppLanguage.th => AppLocale.th,
   };
 
   static AppLanguage parse(String? v) =>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_selfcheck_target_title">ตรวจสอบการควบคุมมือถือในเครื่อง</string>
+    <string name="phone_selfcheck_target_tap">เพิ่มตัวนับทดสอบ</string>
+    <string name="phone_selfcheck_target_input">ทดสอบแทนที่ข้อความคงที่</string>
+    <string name="phone_selfcheck_target_pattern">ลายพิกเซลทดสอบในเครื่อง</string>
+</resources>

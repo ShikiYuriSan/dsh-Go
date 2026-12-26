@@ -1,0 +1,6 @@
+{
+  "phoneStartupFailureStopping": "เริ่มทำงานไม่สำเร็จ กำลังหยุด",
+  "phoneStartupFailureStoppingDetail": "เริ่มทำงานไม่สำเร็จ กำลังหยุด: {reason}",
+  "phoneStartupTokenTimeout": "เริ่มทำงานหมดเวลา (ไม่ได้รับ Token เริ่มระบบภายใน 180 วินาที) ลองดูบันทึกเพิ่มเติม",
+  "phoneStartupPortNotReady": "ได้รับ Token เริ่มระบบแล้ว แต่พอร์ตบริการบนเครื่องนี้ยังไม่พร้อม ลองดูบันทึกเพิ่มเติม"
+}

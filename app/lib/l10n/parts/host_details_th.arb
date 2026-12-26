@@ -1,0 +1,4 @@
+{
+  "hostDetailsConnectionType": "ประเภทการเชื่อมต่อ",
+  "hostDetailsSshNetworkHint": "ใช้การเชื่อมต่อผ่านอุโมงค์ SSH จึงไม่รองรับการตรวจเส้นทาง LAN / P2P และการวัดค่าความหน่วง"
+}

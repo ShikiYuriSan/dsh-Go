@@ -1,0 +1,11 @@
+{
+  "petActionSending": "กำลังส่ง…",
+  "petActionTargetChanged": "โฮสต์เปลี่ยนแล้ว เปิด “ถามด่วน” ใหม่อีกครั้ง ข้อความยังเก็บไว้ให้",
+  "petActionSendFailed": "ส่งไม่สำเร็จ ข้อความยังเก็บไว้ให้ ลองใหม่อีกครั้ง",
+  "petActionBusy": "แชตนี้กำลังทำงานอยู่ เลือก “แชตใหม่” แทน",
+  "petActionVoiceMissing": "ไปดาวน์โหลดโมเดลเสียงแบบออฟไลน์ในแอปก่อน",
+  "petActionVoiceTitle": "ถามด่วนด้วยเสียง",
+  "petActionVoiceReturn": "กลับไปหาสัตว์เลี้ยง",
+  "petActionVoiceStop": "หยุดอัดเสียง",
+  "petActionVoiceStart": "เริ่มอัดเสียง"
+}

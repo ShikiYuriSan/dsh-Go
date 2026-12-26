@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <b>日本語</b> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
+  <a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <b>日本語</b> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a> · <a href="README.th.md">ไทย</a>
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@
 - **ネイティブチャット**：実行中の割り込みやキュー送信、同じセッションのままネイティブ UI と公式 Web UI の行き来、インタラクティブカードや HTML ミニアプリ、音声入力・リアルタイム通話に対応。
 - **プラグインと MCP**：アプリ内プラグインマーケット、Feishu / WeCom / DingTalk / Notion / Linear などのコネクタ、カスタム MCP サーバー設定（Codex / Claude Code からのインポート対応）。
 - **端末操作**：必要に応じてスマホ操作を有効化できます（Android ユーザー補助 / Shizuku、iOS CoreDevice / XCTest、HarmonyOS システム操作）。パスワードや決済まわりは既定でガードされます。
-- **共有・酒場・6 言語対応**：共有カード、エンドツーエンド暗号化リプレイ、SillyTavern 互換の**酒場**に加え、English・简体中文・日本語・Русский・한국어・Español をネイティブ搭載。
+- **共有・酒場・7 言語対応**：共有カード、エンドツーエンド暗号化リプレイ、SillyTavern 互換の**酒場**に加え、English・简体中文・日本語・Русский・한국어・Español・ไทย をネイティブ搭載。
 
 ## インストール
 

@@ -62,6 +62,7 @@ Name: "ja"; MessagesFile: "compiler:Languages\Japanese.isl"
 Name: "ko"; MessagesFile: "compiler:Languages\Korean.isl"
 Name: "ru"; MessagesFile: "compiler:Languages\Russian.isl"
 Name: "es"; MessagesFile: "compiler:Languages\Spanish.isl"
+Name: "th"; MessagesFile: "compiler:Default.isl,Thai.isl"
 
 [CustomMessages]
 zh.TaskDesktopIcon=创建桌面快捷方式
@@ -82,6 +83,9 @@ ru.LaunchApp=Запустить DSH Go сейчас
 es.TaskDesktopIcon=Crear un acceso directo en el escritorio
 es.TaskAutoStart=Iniciar automáticamente minimizado en la bandeja
 es.LaunchApp=Iniciar DSH Go ahora
+th.TaskDesktopIcon=สร้างทางลัดบนเดสก์ท็อป
+th.TaskAutoStart=เปิดอัตโนมัติแบบย่อไปที่ถาดระบบเมื่อเปิดเครื่อง
+th.LaunchApp=เปิด DSH Go ทันที
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:TaskDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"

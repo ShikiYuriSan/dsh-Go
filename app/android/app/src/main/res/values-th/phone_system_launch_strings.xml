@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_system_start_attempted">ลองสั่ง %1$s แล้ว ตรวจสอบหน้าจอจริงด้วย ระบบตอบกลับมายังไม่ยืนยันว่าทำเสร็จ</string>
+    <string name="phone_system_start_rejected">ลองสั่ง %1$s แล้ว แต่การเรียกระบบล้มเหลว ตรวจสอบสถานะจริงก่อนลองใหม่</string>
+    <string name="phone_system_review_notice">ตรวจสอบก่อนว่าการทำงานเดิมเสร็จแล้วหรือยัง ถ้ายังไม่เสร็จให้ทำเองให้เรียบร้อยแล้วแตะ “ทำต่อ” DSH จะไม่ส่งคำขอเดิมซ้ำอีก</string>
+    <string name="phone_system_review_unavailable">เปิดหน้าตรวจสอบด้วยตนเองไม่ได้ คำขอเดิมถูกลองส่งไปแล้วและจะไม่ทำซ้ำ ตรวจสอบที่หน้าจอเป้าหมายโดยตรง</string>
+    <string name="phone_system_review_timeout">หมดเวลารอตรวจสอบด้วยตนเอง ยังไม่ทราบผลจริงของการทำงานเดิม ตรวจสอบเองก่อนส่งคำขออื่น</string>
+    <string name="phone_system_review_continued">คุณแตะ “ทำต่อ” แล้ว ระบบจะอ้างอิงสถานะจากหน้าจอปัจจุบัน และไม่ได้ส่งคำขอเดิมซ้ำ</string>
+    <string name="phone_system_handler_unconfirmed">การอ่านหน้าจอถัดมาไม่พบแอปที่กำหนดอยู่ด้านหน้า ระบบจะไม่ทำซ้ำ</string>
+    <string name="phone_system_attempt_stopped">%1$s (ลองส่งแล้ว · หยุดหลังจากนั้น)</string>
+    <string name="phone_system_choose_handler">เลือกแอป</string>
+    <string name="phone_system_unknown_app">แอปไม่รู้จัก</string>
+    <string name="phone_system_confirm_unknown">ไม่ทราบแอปที่จะจัดการ อนุญาตการทำงานนี้ (%1$s) ไหม?</string>
+    <string name="phone_system_intent_unavailable">เตรียมคำสั่งระบบนี้ไม่ได้ และไม่ได้ส่งคำขอออกไป</string>
+</resources>

@@ -54,6 +54,7 @@ class ModelSocialCardDrafter implements SocialCardDrafter {
       'ru' => 'Russian',
       'es' => 'Spanish',
       'ko' => 'Korean',
+      'th' => 'Thai',
       _ => 'English',
     };
     final system =

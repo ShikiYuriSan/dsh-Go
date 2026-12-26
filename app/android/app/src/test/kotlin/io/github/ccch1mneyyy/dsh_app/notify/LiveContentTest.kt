@@ -114,8 +114,8 @@ class LiveContentTest {
         assertNotEquals(base, base.copy(locale = "en"))
     }
 
-    @Test fun acceptsAllSixSupportedLocalesAndRejectsUnknown() {
-        for (lang in listOf("zh", "en", "ja", "ru", "es", "ko")) {
+    @Test fun acceptsAllSevenSupportedLocalesAndRejectsUnknown() {
+        for (lang in listOf("zh", "en", "ja", "ru", "es", "ko", "th")) {
             val c = LiveContent.fromMap(running, mapOf("locale" to lang))!!
             assertEquals(lang, c.locale)
         }

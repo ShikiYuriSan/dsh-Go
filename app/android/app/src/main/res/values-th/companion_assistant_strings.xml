@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="companion_assistant_label">DSH Go เพื่อนคู่ใจ</string>
+    <string name="companion_channel">เพื่อนคู่ใจ</string>
+    <string name="companion_reply">ตอบกลับ</string>
+    <string name="companion_always_here">อยู่ตรงนี้เสมอ</string>
+    <string name="companion_open_task">เปิดงาน</string>
+    <string name="companion_you">คุณ</string>
+    <string name="companion_is_here">เพื่อนคู่ใจอยู่ตรงนี้</string>
+</resources>

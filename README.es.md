@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <b>Español</b>
+  <a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <b>Español</b> · <a href="README.th.md">ไทย</a>
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@
 - **Chat nativo:** redirige o encola mensajes a mitad de una respuesta, alterna entre la interfaz nativa y la Web UI oficial en la misma sesión, abre tarjetas interactivas y miniapps HTML, o usa dictado y llamadas de voz.
 - **Plugins y MCP:** tienda de plugins integrada, conectores para Feishu, WeCom, DingTalk, Notion y Linear, y gestión nativa de servidores MCP (con importación desde Codex y Claude Code).
 - **Control del teléfono:** automatización opcional en el dispositivo (Accesibilidad / Shizuku en Android, CoreDevice / XCTest en iOS, acciones del sistema en HarmonyOS); contraseñas y pagos quedan protegidos por defecto.
-- **Compartir, Taberna y 6 idiomas:** tarjetas compartibles, repeticiones web con cifrado de extremo a extremo, **Taberna** compatible con SillyTavern e interfaz nativa en English, 简体中文, 日本語, Русский, 한국어 y Español.
+- **Compartir, Taberna y 7 idiomas:** tarjetas compartibles, repeticiones web con cifrado de extremo a extremo, **Taberna** compatible con SillyTavern e interfaz nativa en English, 简体中文, 日本語, Русский, 한국어, Español y ไทย.
 
 ## Instalación
 

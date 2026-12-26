@@ -37,6 +37,7 @@ import '../shell/golden_harness.dart';
 Future<String> _pages(String asset) async => switch (asset) {
   'assets/skills/dsh-go-guide/zh-04-phone-control.md' => '# 手机操控\n让 DSH 看屏幕。',
   'assets/skills/dsh-go-guide/en-04-phone-control.md' => '# Phone control\nLet DSH read the screen.',
+  'assets/skills/dsh-go-guide/th-04-phone-control.md' => '# ควบคุมมือถือ\nให้ DSH อ่านหน้าจอ',
   'assets/skills/dsh-go-guide/zh-03-engine-hosts.md' => '# 本机引擎与远程主机',
   _ => throw StateError('no asset $asset'),
 };
@@ -99,8 +100,8 @@ void main() {
       );
       final files = (manifest as Map)['files'] as Map;
       for (final topic in AskAiTopic.values) {
-        for (final english in [false, true]) {
-          final asset = guidePageAsset(topic.guidePage, english: english);
+        for (final locale in ['zh', 'en', 'th']) {
+          final asset = guidePageAsset(topic.guidePage, locale: locale);
           expect(files.keys, contains(asset.split('/').last), reason: '$topic → $asset');
         }
         expect(topic.question, isNotEmpty);

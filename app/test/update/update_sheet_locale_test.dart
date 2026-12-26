@@ -57,7 +57,7 @@ void main() {
       final split = _release(byLocale: {'zh': '- 内测', 'en': '- Beta'});
       expect(releaseNotesFor(split, 'zh'), '- 内测');
       expect(releaseNotesFor(split, 'en'), '- Beta');
-      for (final lang in const ['ja', 'ru', 'es', 'ko']) {
+      for (final lang in const ['ja', 'ru', 'es', 'ko', 'th']) {
         expect(releaseNotesFor(split, lang), '- Beta', reason: lang);
       }
       final withJa = _release(byLocale: {'zh': '- 内测', 'en': '- Beta', 'ja': '- ベータ'});
@@ -69,7 +69,7 @@ void main() {
       final release = _release();
       expect(releaseNotesFor(release, 'zh'), '- 插件可以直接显示在原生界面里');
       expect(releaseNotesFor(release, 'en'), '- Plugins can show up natively');
-      for (final lang in const ['ja', 'ru', 'es', 'ko']) {
+      for (final lang in const ['ja', 'ru', 'es', 'ko', 'th']) {
         expect(releaseNotesFor(release, lang), '- Plugins can show up natively', reason: lang);
       }
       expect(releaseNotesFor(_release(notes: '### 中文\n\n- 只有中文'), 'en'), '- 只有中文');

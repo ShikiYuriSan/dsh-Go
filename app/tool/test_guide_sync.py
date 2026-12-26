@@ -21,6 +21,7 @@ Read [README](README.md).
 PAGE = {
     'zh': '# 引擎\n\n<!-- nav: commonSettings,hubSettingsEngine -->\n`设置 › 引擎` · [打开](dshgo://open/engine)\n\n点**启动**，或点**停止操作**。见 [设置](02-settings.md)。\n',
     'en': '# Engine\n\n<!-- nav: commonSettings,hubSettingsEngine -->\n`Settings › Engine` · [Open](dshgo://open/engine)\n\nTap **Start**, or **Stop actions**. See [Settings](02-settings.md).\n',
+    'th': '# เอนจิน\n\n<!-- nav: commonSettings,hubSettingsEngine -->\n`การตั้งค่า › เอนจิน` · [เปิด](dshgo://open/engine)\n\nแตะ **เริ่ม** หรือ **หยุดการทำงาน** ดู [การตั้งค่า](02-settings.md)\n',
 }
 
 PAGE_LINKS = """const catalogPageLinks = <String>{
@@ -51,13 +52,16 @@ class GuideSyncTest(unittest.TestCase):
             {'commonSettings': '设置', 'hubSettingsEngine': '引擎', 'phoneEngineStart': '启动', 'count': '{n} 个'}))
         self.write('app/lib/l10n/parts/hub_en.arb', json.dumps(
             {'commonSettings': 'Settings', 'hubSettingsEngine': 'Engine', 'phoneEngineStart': 'Start', 'count': '{n}'}))
+        self.write('app/lib/l10n/parts/hub_th.arb', json.dumps(
+            {'commonSettings': 'การตั้งค่า', 'hubSettingsEngine': 'เอนจิน', 'phoneEngineStart': 'เริ่ม', 'count': '{n}'}))
         res = 'app/android/app/src/main/res'
         self.write(f'{res}/values-zh/s.xml', '<resources><string name="stop">停止操作</string></resources>')
         self.write(f'{res}/values/s.xml', '<resources><string name="stop">Stop actions</string></resources>')
+        self.write(f'{res}/values-th/s.xml', '<resources><string name="stop">หยุดการทำงาน</string></resources>')
         self.write('app/lib/links/page_links.dart', PAGE_LINKS)
         self.write('app/lib/ui/settings/index/spots.dart', SPOTS)
         self.write('docs/guide/SKILL.md', SKILL)
-        self.write('docs/guide/README.md', '# Guide\n\n> dsh-go 0.9.2\n\n- [引擎](zh/01-engine.md)\n- [Engine](en/01-engine.md)\n')
+        self.write('docs/guide/README.md', '# Guide\n\n> dsh-go 0.9.2\n\n- [引擎](zh/01-engine.md)\n- [Engine](en/01-engine.md)\n- [เอนจิน](th/01-engine.md)\n')
         for locale, text in PAGE.items():
             self.write(f'docs/guide/{locale}/01-engine.md', text)
             self.write(f'docs/guide/{locale}/02-settings.md', '# Settings\n')

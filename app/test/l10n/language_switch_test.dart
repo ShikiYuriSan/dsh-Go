@@ -104,6 +104,18 @@ void main() {
     expect(prefs.getString(AppLanguageController.prefsKey), 'ja');
   });
 
+  testWidgets('switching to Thai updates the locale and avoids falling back to Chinese', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    await pump(tester);
+
+    await choose(tester, AppLanguage.th);
+    expect(AppLocale.current, AppLocale.th);
+    expect(find.text('ไทย'), findsOneWidget);
+    expect(find.text('plain 取消'), findsNothing);
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString(AppLanguageController.prefsKey), 'th');
+  });
+
   testWidgets('a stored choice is there from the first frame', (tester) async {
     SharedPreferences.setMockInitialValues({AppLanguageController.prefsKey: 'en'});
     await AppLanguageController.load();

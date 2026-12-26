@@ -981,6 +981,12 @@ class _CardCanvas extends StatelessWidget {
                     height: 1.75,
                     useSubset: false,
                   ),
+                  'th' => whaleIslandSerif(
+                    size: 12,
+                    color: ink.withValues(alpha: 0.86),
+                    height: 1.65,
+                    useSubset: false,
+                  ),
                   _ => whaleIslandItalic(size: 12.5, color: ink.withValues(alpha: 0.86), height: 1.45, useSubset: false),
                 },
               ),

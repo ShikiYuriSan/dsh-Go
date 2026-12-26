@@ -1,0 +1,23 @@
+{
+  "tavernScripts": "คลังสคริปต์",
+  "tavernScriptsEmpty": "ยังไม่มีสคริปต์ส่วนกลาง",
+  "tavernScriptsEmptyMessage": "นำเข้าไฟล์สคริปต์ JSON จาก Tavern Helper ได้เลย ตัวที่เปิดใช้งานจะทำงานบนผืนผ้าใบเต็มหน้า",
+  "tavernScriptsImport": "นำเข้าสคริปต์",
+  "tavernScriptsImported": "เพิ่ม {count} สคริปต์เข้าคลังแล้ว",
+  "tavernScriptsExportAll": "ส่งออกทั้งหมด",
+  "tavernScriptsOrder": "จัดลำดับ",
+  "tavernScriptsOrderNote": "ทำงานเรียงจากบนลงล่าง ลากปุ่มจับด้านขวาเพื่อย้ายลำดับ",
+  "tavernScriptCount": "{count} รายการ",
+  "tavernScriptUnnamed": "สคริปต์ไม่มีชื่อ",
+  "tavernScriptOpenFolder": "เปิดโฟลเดอร์",
+  "tavernScriptExport": "ส่งออก",
+  "tavernScriptDelete": "ลบ",
+  "tavernScriptDeleteTitle": "ลบ “{name}” ไหม?",
+  "tavernScriptDeleteMessage": "ตัวแปรและปุ่มทั้งหมดของสคริปต์นี้จะถูกลบไปด้วย และกู้คืนไม่ได้",
+  "tavernChatScripts": "สคริปต์",
+  "tavernChatScriptsNote": "เรียงตามลำดับการทำงาน",
+  "tavernScriptSourceGlobal": "ส่วนกลาง",
+  "tavernScriptSourcePreset": "พรีเซ็ต",
+  "tavernScriptSourceCard": "การ์ด",
+  "tavernChatScriptsSkipped": "มี {count} สคริปต์ที่ไม่ได้ทำงาน"
+}

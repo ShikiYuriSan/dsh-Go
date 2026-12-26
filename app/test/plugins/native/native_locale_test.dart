@@ -213,12 +213,13 @@ void main() {
     locale.close();
   });
 
-  test('explicit ja/ru/es/ko languages emit their own locale tags', () async {
+  test('explicit ja/ru/es/ko/th languages emit their own locale tags', () async {
     for (final (language, expected) in const [
       (AppLanguage.ja, 'ja'),
       (AppLanguage.ru, 'ru'),
       (AppLanguage.es, 'es'),
       (AppLanguage.ko, 'ko'),
+      (AppLanguage.th, 'th'),
     ]) {
       final container = ProviderContainer(
         overrides: [appLanguageProvider.overrideWith(() => _Fixed(language))],

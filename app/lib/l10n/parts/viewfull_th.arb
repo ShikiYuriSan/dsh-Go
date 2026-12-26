@@ -1,0 +1,9 @@
+{
+  "viewFullOpen": "ดูเต็มจอ",
+  "viewFullReset": "รีเซ็ตมุมมอง",
+  "viewFullPlotHint": "จีบนิ้วซูม · ลากเลื่อน · แตะสองครั้งเพื่อรีเซ็ต",
+  "viewFullChartHint": "จีบนิ้วซูม · ปัดซ้ายขวา",
+  "viewFullChart": "แผนภูมิ",
+  "viewFullPlot": "กราฟฟังก์ชัน",
+  "viewFullTable": "ตาราง"
+}

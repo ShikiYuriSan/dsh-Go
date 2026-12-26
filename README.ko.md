@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ru.md">Русский</a> · <b>한국어</b> · <a href="README.es.md">Español</a>
+  <a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ru.md">Русский</a> · <b>한국어</b> · <a href="README.es.md">Español</a> · <a href="README.th.md">ไทย</a>
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@
 - **네이티브 채팅:** 실행 중 끼어들기·대기열 전송, 같은 세션에서 네이티브 UI와 공식 Web UI 전환, 인터랙티브 카드와 HTML 미니앱, 음성 입력과 실시간 음성 통화를 지원합니다.
 - **플러그인과 MCP:** 앱 내 플러그인 마켓, Feishu·WeCom·DingTalk·Notion·Linear 커넥터, 커스텀 MCP 서버 네이티브 관리(Codex / Claude Code 가져오기 지원).
 - **기기 제어:** 필요할 때만 기기 자동화를 켤 수 있습니다(Android 접근성 / Shizuku, iOS CoreDevice / XCTest, HarmonyOS 시스템 동작). 비밀번호나 결제 화면은 기본으로 차단됩니다.
-- **공유, 선술집, 6개 언어:** 공유 카드, 종단간 암호화 웹 리플레이, SillyTavern 호환 **선술집**, 그리고 English · 简体中文 · 日本語 · Русский · 한국어 · Español 네이티브 UI.
+- **공유, 선술집, 7개 언어:** 공유 카드, 종단간 암호화 웹 리플레이, SillyTavern 호환 **선술집**, 그리고 English · 简体中文 · 日本語 · Русский · 한국어 · Español · ไทย 네이티브 UI.
 
 ## 설치
 

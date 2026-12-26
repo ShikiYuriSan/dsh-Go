@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_prompt_approval_title">DSH Go · ขออนุมัติ</string>
+    <string name="phone_prompt_review_title">DSH Go · รอตรวจสอบ</string>
+    <string name="phone_prompt_native_title">DSH Go · ควบคุมมือถือ</string>
+    <string name="phone_confirm_plan_apps">อนุญาตให้ DSH ควบคุมแอปเหล่านี้ระหว่างงานนี้ไหม?\n%1$s</string>
+    <string name="phone_prompt_handoff_title">DSH Go · ถึงตาคุณแล้ว</string>
+    <string name="phone_prompt_allow_once">อนุญาตครั้งนี้</string>
+    <string name="phone_prompt_allow_app">อนุญาตรอบนี้</string>
+    <string name="phone_prompt_reject">ยกเลิก</string>
+    <string name="phone_prompt_open">ดูในแอป</string>
+    <string name="phone_prompt_later">ไว้ทีหลัง</string>
+    <string name="phone_prompt_stop">หยุดงาน</string>
+    <string name="phone_prompt_continue">ทำต่อ</string>
+    <string name="phone_prompt_remaining">เหลืออีก %1$d วินาที · ถ้าไม่ตอบจะไม่อนุญาต</string>
+    <string name="phone_prompt_result_channel">ผลลัพธ์การควบคุมมือถือ</string>
+    <string name="phone_prompt_result_title">DSH Go · งานเสร็จแล้ว</string>
+    <string name="phone_prompt_result_text">ดูผลลัพธ์</string>
+    <string name="phone_skill_draft_title">DSH เรียนรู้ขั้นตอนใหม่แล้ว: %1$s</string>
+    <string name="phone_skill_draft_open">แตะเพื่อดูฉบับร่างในแชตนี้</string>
+</resources>

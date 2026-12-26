@@ -1,0 +1,80 @@
+{
+  "string": [
+    {
+      "name": "phone_reminder_close",
+      "value": "ปิด"
+    },
+    {
+      "name": "module_desc",
+      "value": "คำอธิบายโมดูล"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "คำอธิบาย"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "DSH Go"
+    },
+    {
+      "name": "mic_reason",
+      "value": "ใช้สำหรับการป้อนด้วยเสียงและการบันทึกเสียงที่คุณเริ่มเอง"
+    },
+    {
+      "name": "shortcut_new_chat",
+      "value": "แชตใหม่"
+    },
+    {
+      "name": "shortcut_voice_input",
+      "value": "ป้อนด้วยเสียง"
+    },
+    {
+      "name": "dsh_pasteboard_reason",
+      "value": "อ่านคลิปบอร์ดเมื่อคุณเลือกวาง"
+    },
+    {
+      "name": "dsh_paste_prompt",
+      "value": "แตะปุ่มวางของระบบเพื่ออนุญาตให้อ่านคลิปบอร์ดครั้งนี้"
+    },
+    {
+      "name": "dsh_paste_cancel",
+      "value": "ยกเลิก"
+    },
+    {
+      "name": "dsh_voice_stop",
+      "value": "ปลั๊กอินกำลังฟังอยู่ แตะเพื่อหยุด"
+    },
+    {
+      "name": "dsh_paste_denied",
+      "value": "ยังไม่ได้รับสิทธิ์วาง แตะปุ่มวางอีกครั้ง"
+    },
+    {
+      "name": "dsh_paste_empty",
+      "value": "ไม่มีข้อความในคลิปบอร์ดให้วาง"
+    },
+    {
+      "name": "dsh_paste_failed",
+      "value": "อ่านคลิปบอร์ดไม่ได้ ลองอีกครั้งหรือพิมพ์ข้อความเอง"
+    },
+    {
+      "name": "companion_widget_label",
+      "value": "ห้องเพื่อนคู่ใจ"
+    },
+    {
+      "name": "companion_widget_description",
+      "value": "เธออยู่บนหน้าจอหลักของคุณ แตะเพื่อเข้าไปหา"
+    },
+    {
+      "name": "companion_widget_name",
+      "value": "สาวน้อยวาฬ"
+    },
+    {
+      "name": "companion_widget_waiting",
+      "value": "รอคุณอยู่ในห้อง"
+    },
+    {
+      "name": "companion_widget_asleep",
+      "value": "หลับอยู่"
+    }
+  ]
+}

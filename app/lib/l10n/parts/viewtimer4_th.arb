@@ -1,0 +1,9 @@
+{
+  "viewTimerAlarmText": "ครบ {length} แล้ว",
+  "viewTimerAlarmHours": "{count} ชั่วโมง",
+  "viewTimerAlarmMinutes": "{count} นาที",
+  "viewTimerAlarmSeconds": "{count} วินาที",
+  "viewTimerAlarmChannel": "ตัวจับเวลา",
+  "viewTimerAlarmOff": "ปิดการแจ้งเตือนอยู่ ตอน DSH Go อยู่เบื้องหลังจะไม่เตือนเมื่อครบเวลา",
+  "viewTimerAlarmSettings": "เปิดใช้งาน"
+}

@@ -49,7 +49,7 @@ void main() {
     expect(guide.files.keys.toSet(), files.values.toSet());
     expect(
       guide.files.keys,
-      containsAll(['SKILL.md', 'README.md', 'zh/04-phone-control.md', 'en/04-phone-control.md']),
+      containsAll(['SKILL.md', 'README.md', 'zh/04-phone-control.md', 'en/04-phone-control.md', 'th/04-phone-control.md']),
     );
     expect(guide.writeOrder.last.key, 'SKILL.md');
     expect(guide.skillMd.split('\n').first, '---');
@@ -62,6 +62,7 @@ void main() {
     };
     expect(pages('zh'), isNotEmpty);
     expect(pages('en'), pages('zh'));
+    expect(pages('th'), pages('zh'));
 
     // Relative links land on a file of the bundle, wherever it is installed.
     final link = RegExp(r'\]\(([^)\s]+)\)');
@@ -177,7 +178,7 @@ void main() {
       expect(checked, greaterThan(10));
     });
 
-    for (final lang in ['zh', 'en']) {
+    for (final lang in ['zh', 'en', 'th']) {
       test('no $lang page names a row only Android has as if it were on screen', () {
         final l10n = lookupL10n(Locale(lang));
         // 系统操作 has a row called this too.

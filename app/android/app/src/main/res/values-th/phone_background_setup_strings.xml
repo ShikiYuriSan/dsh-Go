@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="background_gate_checking">กำลังเชื่อมต่อช่องทางหน้าจอพื้นหลัง…</string>
+    <string name="background_setup_old_service">บริการพื้นหลังเวอร์ชันเก่าจากก่อนอัปเดตแอปยังทำงานอยู่และแทนที่ไม่ได้ หยุดบริการ DSH Go ใน Shizuku แล้วเชื่อมต่อใหม่</string>
+    <string name="background_setup_bind_timeout">หมดเวลาเชื่อมต่อ Shizuku ตรวจสอบว่า Shizuku กำลังทำงานอยู่แล้วเชื่อมต่อใหม่</string>
+    <string name="background_setup_unbind_wait">การเชื่อมต่อเดิมยังปิดไม่เสร็จ รอสักครู่แล้วเชื่อมต่อใหม่</string>
+    <string name="background_setup_unbind_failed">ปล่อยการเชื่อมต่อเดิมไม่สำเร็จ รีสตาร์ตบริการ DSH Go ใน Shizuku</string>
+    <string name="background_setup_bind_failed">เชื่อมต่อบริการพื้นหลังของ Shizuku ไม่สำเร็จ ลองเชื่อมต่อใหม่</string>
+</resources>

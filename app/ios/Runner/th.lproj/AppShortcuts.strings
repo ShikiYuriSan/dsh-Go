@@ -1,0 +1,5 @@
+"Ask ${applicationName}" = "ถาม ${applicationName}";
+"Ask ${applicationName} something" = "ถามอะไรสักอย่างกับ ${applicationName}";
+"Talk to ${applicationName}" = "คุยกับ ${applicationName}";
+"Voice input in ${applicationName}" = "ป้อนด้วยเสียงใน ${applicationName}";
+"New conversation in ${applicationName}" = "เริ่มแชตใหม่ใน ${applicationName}";
