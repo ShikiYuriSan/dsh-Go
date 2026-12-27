@@ -10,8 +10,8 @@
 
 (function () {
   var browserLanguage = typeof document !== 'undefined' && typeof navigator !== 'undefined' ? navigator.language || '' : '';
-  var lang = !browserLanguage || /^zh/i.test(browserLanguage) ? 'zh' : 'en';
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var lang = !browserLanguage || /^zh/i.test(browserLanguage) ? 'zh' : /^th/i.test(browserLanguage) ? 'th' : 'en';
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang === 'th' ? 'th' : 'en';
   var I18N = {
     "zh": {
       "defaultModel": "默认模型",
@@ -158,6 +158,67 @@
         "one": "{n} line",
         "other": "{n} lines"
       }
+    },
+    "th": {
+      "defaultModel": "โมเดลเริ่มต้น",
+      "defaultPreset": "พรีเซ็ตเริ่มต้น",
+      "agent": "Agent",
+      "subagent": "ซับเอเจนต์",
+      "subagentModel": "โมเดลซับเอเจนต์",
+      "deepseekModel": "โมเดล DeepSeek",
+      "deepseekAccountModel": "โมเดลบัญชี DeepSeek",
+      "customProvider": "ผู้ให้บริการโมเดลกำหนดเอง",
+      "web": "เชื่อมต่อเว็บ",
+      "webSearch": "ค้นหาเว็บ",
+      "webSearchApi": "API ค้นหาเว็บ",
+      "commands": "รันคำสั่ง",
+      "permissions": "สิทธิ์",
+      "chatLog": "บันทึกแชต",
+      "thinkingTranslation": "แปลขั้นตอนการคิด",
+      "language": "ภาษา",
+      "webAppearance": "รูปลักษณ์ DSH Web",
+      "webChat": "แชต DSH Web",
+      "webInput": "การป้อนข้อมูล DSH Web",
+      "dshOfficial": "DSH ทางการ",
+      "plugin": "ปลั๊กอิน",
+      "source": "แหล่งที่มา",
+      "version": "เวอร์ชัน",
+      "checksum": "เช็กซัม",
+      "checksumIncluded": "แนบเช็กซัมมาด้วย",
+      "pluginSuffix": " · ปลั๊กอิน dsh-go",
+      "profile": "การตั้งค่า dsh-go",
+      "official": "ทางการ",
+      "settings": "การตั้งค่า",
+      "preset": "พรีเซ็ต",
+      "skill": "สกิล",
+      "globalInstructions": "คำสั่งส่วนกลาง",
+      "viewerTitle": "ดูแชต · dsh-go",
+      "incompleteLink": "ลิงก์นี้ไม่สมบูรณ์",
+      "wechatHint": "แตะ “…” มุมขวาบน แล้วเปิดในเบราว์เซอร์",
+      "shareTitle": "การแชร์ dsh-go",
+      "viewInApp": "ดูเนื้อหานี้ใน dsh-go",
+      "errorNewer": "อัปเดต dsh-go เพื่อเปิดรายการนี้",
+      "errorGist": "อ่าน Gist นี้ไม่ได้",
+      "errorCode": "รหัสแชร์นี้ไม่สมบูรณ์หรือเสียหาย",
+      "share": "แชร์",
+      "reading": "กำลังอ่าน…",
+      "openApp": "เปิดใน dsh-go",
+      "download": "ดาวน์โหลด dsh-go",
+      "plugins": "ปลั๊กอิน",
+      "workshop": "เวิร์กชอป",
+      "workshopPet": "สัตว์เลี้ยง",
+      "workshopCompanion": "เพื่อนคู่ใจ",
+      "workshopTheme": "ชุดธีม",
+      "presets": "พรีเซ็ต",
+      "skills": "สกิล",
+      "pluginCount": "{n} ปลั๊กอิน",
+      "workshopCount": "{n} ผลงานเวิร์กชอป",
+      "settingCount": "{n} การตั้งค่า",
+      "presetCount": "{n} พรีเซ็ต",
+      "skillCount": "{n} สกิล",
+      "itemCount": "{n} รายการ",
+      "fileCount": "{n} ไฟล์",
+      "lineCount": "{n} บรรทัด"
     }
   };
 

@@ -18,8 +18,8 @@
 (function (root) {
   // A non-browser runtime may expose a default navigator; keep tests in Chinese.
   var browserLanguage = typeof document !== 'undefined' && typeof navigator !== 'undefined' ? navigator.language || '' : '';
-  var lang = !browserLanguage || /^zh/i.test(browserLanguage) ? 'zh' : 'en';
-  if (typeof document !== 'undefined' && document.documentElement) document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var lang = !browserLanguage || /^zh/i.test(browserLanguage) ? 'zh' : /^th/i.test(browserLanguage) ? 'th' : 'en';
+  if (typeof document !== 'undefined' && document.documentElement) document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang === 'th' ? 'th' : 'en';
   var I18N = {
     "zh": {
       "chat": "对话",
@@ -157,6 +157,67 @@
         "other": "{count} tokens"
       },
       "viewerTitle": "View chat · dsh-go"
+    },
+    "th": {
+      "chat": "แชต",
+      "copy": "คัดลอก",
+      "copied": "คัดลอกแล้ว",
+      "allText": "ข้อความทั้งหมด",
+      "progress": "ความคืบหน้าการเล่นซ้ำ",
+      "speed": "ความเร็ว",
+      "openApp": "เปิดใน dsh-go",
+      "download": "ดาวน์โหลด dsh-go",
+      "saveChat": "บันทึกไฟล์แชต",
+      "pause": "หยุดชั่วคราว",
+      "replay": "เล่นซ้ำ",
+      "play": "เล่น",
+      "goalResume": "สานต่อเป้าหมาย",
+      "schedule": "งานอัตโนมัติ",
+      "auto": "อัตโนมัติ",
+      "image": "รูปภาพ",
+      "thinkingActive": "กำลังคิด…",
+      "thinking": "กำลังคิด",
+      "interrupted": "หยุดกลางคัน",
+      "declined": "ปฏิเสธแล้ว",
+      "failed": "ไม่สำเร็จ",
+      "cancelled": "ยกเลิกแล้ว",
+      "outputCut": "ผลลัพธ์ (ตัดทอน)",
+      "output": "ผลลัพธ์",
+      "stopped": "หยุดแล้ว",
+      "error": "เกิดข้อผิดพลาด",
+      "completed": "เสร็จแล้ว",
+      "allDone": "เสร็จหมดแล้ว",
+      "now": "กำลังทำ: ",
+      "next": "ถัดไป: ",
+      "goal": "เป้าหมาย",
+      "paused": "หยุดชั่วคราว",
+      "blocked": "ติดขัด",
+      "achieved": "สำเร็จแล้ว",
+      "pickFile": "เลือกไฟล์",
+      "viewChat": "ดูแชต",
+      "pickHint": "เลือกหรือลากไฟล์ .dshgo มาวาง",
+      "fileTooLarge": "ไฟล์ใหญ่เกินไป",
+      "drop": "ปล่อยเพื่อเปิด",
+      "opening": "กำลังเปิด…",
+      "errorNewer": "อัปเดต dsh-go เพื่อเปิดไฟล์นี้",
+      "errorBrowser": "เบราว์เซอร์นี้เปิดไม่ได้ ลองใช้เบราว์เซอร์เวอร์ชันใหม่กว่า",
+      "errorKind": "นี่ไม่ใช่ไฟล์แชต",
+      "errorGone": "ลิงก์นี้หมดอายุหรือถูกลบไปแล้ว",
+      "errorNetwork": "เปิดไม่ได้ ตรวจสอบเครือข่ายแล้วลองใหม่",
+      "errorKey": "ลิงก์นี้ไม่สมบูรณ์",
+      "errorFormat": "ไฟล์นี้ไม่สมบูรณ์หรือเสียหาย",
+      "seconds": "{n} วิ",
+      "minutes": "{n} นาที",
+      "hours": "{n} ชม.",
+      "date": "{day}/{month}/{year}",
+      "turnRangeOne": "รอบที่ {from} จาก {total}",
+      "turnRange": "รอบที่ {from}–{to} จาก {total}",
+      "steps": "{n} ขั้นตอน",
+      "toolCalls": "เรียกเครื่องมือ {n} ครั้ง",
+      "messages": "{n} ข้อความ",
+      "thoughts": "ความคิด {n} ช่วง",
+      "tokenCount": "{count} tokens",
+      "viewerTitle": "ดูแชต · dsh-go"
     }
   };
 

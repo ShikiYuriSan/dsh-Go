@@ -11,7 +11,7 @@ const replayViewerPage = r'''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-e8xXjviDvy6rniQBfIzuyjs+lrzHeV6UiAuXdX5I2Qg='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-zJK7dmmzyMMkPja7vWShVTaTJOo9PGpKZua7xsvOBSo='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="color-scheme" content="light dark">
 <title>__DSHGO_TITLE__</title>
 <style>/* dsh-go conversation viewer (viewer.js). Shared by the landing page and the
@@ -264,8 +264,8 @@ const replayViewerPage = r'''<!doctype html>
 (function (root) {
   // A non-browser runtime may expose a default navigator; keep tests in Chinese.
   var browserLanguage = typeof document !== 'undefined' && typeof navigator !== 'undefined' ? navigator.language || '' : '';
-  var lang = !browserLanguage || /^zh/i.test(browserLanguage) ? 'zh' : 'en';
-  if (typeof document !== 'undefined' && document.documentElement) document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var lang = !browserLanguage || /^zh/i.test(browserLanguage) ? 'zh' : /^th/i.test(browserLanguage) ? 'th' : 'en';
+  if (typeof document !== 'undefined' && document.documentElement) document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang === 'th' ? 'th' : 'en';
   var I18N = {
     "zh": {
       "chat": "对话",
@@ -403,6 +403,67 @@ const replayViewerPage = r'''<!doctype html>
         "other": "{count} tokens"
       },
       "viewerTitle": "View chat · dsh-go"
+    },
+    "th": {
+      "chat": "แชต",
+      "copy": "คัดลอก",
+      "copied": "คัดลอกแล้ว",
+      "allText": "ข้อความทั้งหมด",
+      "progress": "ความคืบหน้าการเล่นซ้ำ",
+      "speed": "ความเร็ว",
+      "openApp": "เปิดใน dsh-go",
+      "download": "ดาวน์โหลด dsh-go",
+      "saveChat": "บันทึกไฟล์แชต",
+      "pause": "หยุดชั่วคราว",
+      "replay": "เล่นซ้ำ",
+      "play": "เล่น",
+      "goalResume": "สานต่อเป้าหมาย",
+      "schedule": "งานอัตโนมัติ",
+      "auto": "อัตโนมัติ",
+      "image": "รูปภาพ",
+      "thinkingActive": "กำลังคิด…",
+      "thinking": "กำลังคิด",
+      "interrupted": "หยุดกลางคัน",
+      "declined": "ปฏิเสธแล้ว",
+      "failed": "ไม่สำเร็จ",
+      "cancelled": "ยกเลิกแล้ว",
+      "outputCut": "ผลลัพธ์ (ตัดทอน)",
+      "output": "ผลลัพธ์",
+      "stopped": "หยุดแล้ว",
+      "error": "เกิดข้อผิดพลาด",
+      "completed": "เสร็จแล้ว",
+      "allDone": "เสร็จหมดแล้ว",
+      "now": "กำลังทำ: ",
+      "next": "ถัดไป: ",
+      "goal": "เป้าหมาย",
+      "paused": "หยุดชั่วคราว",
+      "blocked": "ติดขัด",
+      "achieved": "สำเร็จแล้ว",
+      "pickFile": "เลือกไฟล์",
+      "viewChat": "ดูแชต",
+      "pickHint": "เลือกหรือลากไฟล์ .dshgo มาวาง",
+      "fileTooLarge": "ไฟล์ใหญ่เกินไป",
+      "drop": "ปล่อยเพื่อเปิด",
+      "opening": "กำลังเปิด…",
+      "errorNewer": "อัปเดต dsh-go เพื่อเปิดไฟล์นี้",
+      "errorBrowser": "เบราว์เซอร์นี้เปิดไม่ได้ ลองใช้เบราว์เซอร์เวอร์ชันใหม่กว่า",
+      "errorKind": "นี่ไม่ใช่ไฟล์แชต",
+      "errorGone": "ลิงก์นี้หมดอายุหรือถูกลบไปแล้ว",
+      "errorNetwork": "เปิดไม่ได้ ตรวจสอบเครือข่ายแล้วลองใหม่",
+      "errorKey": "ลิงก์นี้ไม่สมบูรณ์",
+      "errorFormat": "ไฟล์นี้ไม่สมบูรณ์หรือเสียหาย",
+      "seconds": "{n} วิ",
+      "minutes": "{n} นาที",
+      "hours": "{n} ชม.",
+      "date": "{day}/{month}/{year}",
+      "turnRangeOne": "รอบที่ {from} จาก {total}",
+      "turnRange": "รอบที่ {from}–{to} จาก {total}",
+      "steps": "{n} ขั้นตอน",
+      "toolCalls": "เรียกเครื่องมือ {n} ครั้ง",
+      "messages": "{n} ข้อความ",
+      "thoughts": "ความคิด {n} ช่วง",
+      "tokenCount": "{count} tokens",
+      "viewerTitle": "ดูแชต · dsh-go"
     }
   };
 
@@ -1998,4 +2059,4 @@ DshgoViewer.boot();
 ''';
 
 /// What the page was built from (test/share_code/replay_viewer_sync_test.dart).
-const replayViewerSourceHash = '0cd8e665d47c7b51a809a078b82ff2de0b91218e4f26584468e1a1955053e307';
+const replayViewerSourceHash = '2b2585e5b8749a73f18b003e82ca4d82773b34864605b73a02571ac5a08f252c';

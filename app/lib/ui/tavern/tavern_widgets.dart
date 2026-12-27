@@ -216,16 +216,23 @@ Future<void> showTavernActions(BuildContext context, List<(IconData, String, Voi
 /// Our own sample card (assets/tavern), written for DSH Go: two greetings,
 /// example lines and a small lorebook to try the tavern with.
 const tavernSampleCardAsset = 'assets/tavern/sample_innkeeper.json';
+const tavernSampleCardAssetTh = 'assets/tavern/sample_innkeeper_th.json';
+
+/// Picks the localized sample card asset for [locale].
+String tavernSampleCardAssetFor(Locale locale) =>
+    locale.languageCode == 'th' ? tavernSampleCardAssetTh : tavernSampleCardAsset;
 
 /// Imports the sample card; says how it went. Returns the character, or null.
 Future<TavernCharacter?> importSampleTavernCard(BuildContext context, WidgetRef ref) async {
   final l10n = context.l10n;
   final messenger = ScaffoldMessenger.of(context);
+  final asset = tavernSampleCardAssetFor(Localizations.maybeLocaleOf(context) ?? AppLocale.current);
+  final fileName = asset.split('/').last;
   try {
-    final data = await rootBundle.load(tavernSampleCardAsset);
+    final data = await rootBundle.load(asset);
     final character = await ref
         .read(tavernProvider)
-        .importCard(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), fileName: 'sample_innkeeper.json');
+        .importCard(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), fileName: fileName);
     messenger.showSnackBar(SnackBar(content: Text(l10n.tavernImported(character.name))));
     return character;
   } on Object {

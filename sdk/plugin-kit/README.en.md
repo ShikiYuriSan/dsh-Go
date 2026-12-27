@@ -1,6 +1,6 @@
 # @dsh-go/plugin-kit
 
-English | [中文](README.md)
+English | [中文](README.md) · [ไทย](README.th.md)
 
 The author kit for dsh-go native plugins. Zero runtime dependencies, Node 22.19+. Not published to npm: use it from this repository, or copy the files you need into your plugin.
 

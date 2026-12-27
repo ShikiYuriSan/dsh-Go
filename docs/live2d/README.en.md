@@ -1,5 +1,7 @@
 # Companion room · Live2D model guide
 
+[中文](README.md) · [ไทย](README.th.md)
+
 > For model authors and anyone who wants to import their own model. By the end you should know how to make an asset pack that loads, stands on the stage, turns its head, blinks and reacts to touch — and exactly what a fitting (adapter) can and cannot do.
 
 The Companion room is a fixed Live2D stage: the app owns the stage code and the procedural motion, and models come in as **asset packs**. Fitting happens on two levels:

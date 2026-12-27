@@ -1,5 +1,7 @@
 # 做一只 dsh-go 宠物包（作者指南）
 
+[English](README.en.md) · [ไทย](README.th.md)
+
 dsh-go 的状态宠物是「一个 zip + 一份 `pack.json` + 几张平铺 PNG」。做完后先在本机 App 里导入自测，满意了再到创意工坊投稿。
 
 **最短路径**
